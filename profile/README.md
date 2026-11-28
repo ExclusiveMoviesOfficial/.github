@@ -37,7 +37,7 @@ Services are configured through `MR_EX_*` environment variables, so the same cod
 
 | Component | What it is |
 |---|---|
-| **@exclusivemoviesofficial/sdk** (TypeScript) | Typed client for MR EX: chat with streaming, exact math, image generation, Arabic TTS, health. Zero runtime dependencies. |
+| **@exclusivemoviesofficial/sdk** (TypeScript, private package) | Typed client for MR EX: chat with streaming, exact math, image generation, Arabic TTS, health. Zero runtime dependencies. Distributed as a private package, not publicly installable. |
 | **mrex-sdk-python** | Python client using only the standard library. |
 | **mrex-cli** (`mrex`) | Command-line interface: interactive chat, one-shot questions, health checks and a setup doctor. Pure Node, no dependencies. |
 | **mrex-code** | TypeScript command-line tool for chat, code review, test generation and service health. |
